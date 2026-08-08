@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+pyscf
+ffsim
+qiskit
+qiskit-aer
+qiskit-nature
+scipy
+psutil
